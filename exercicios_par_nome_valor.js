@@ -5,8 +5,17 @@ Exercícios Práticos - Par Nome/Valor
 */
 
 // 1. Declare uma variável string e exiba seu valor no console.
-
+var nome = "Gustavo";
+console.log( "tipo da variavel",typeof nome);
+console.log("Meu nome e:", nome)
 // 2. Crie um objeto com pelo menos 3 pares nome/valor e exiba uma das propriedades.
+let numero = "10";
+console.log("Tipo de variavel", typeof numero);
+console.log("Sua numerica e:", numero);
+
+numero = "10";
+console.log("Tipo de variavel", typeof numero);
+console.log("Sua nova numerica e:", numero);
 
 // 3. Crie um array com 5 elementos e exiba o terceiro elemento.
 
